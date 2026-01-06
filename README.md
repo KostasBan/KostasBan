@@ -1,4 +1,6 @@
 ## Hi there 👋
+<!-- Profile Views -->
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=KostasBan&label=Profile%20views&color=0e75b6&style=flat" alt="KostasBan" /> </p>
 
 <!--
 **KostasBan/KostasBan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
