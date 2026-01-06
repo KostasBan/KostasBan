@@ -1,18 +1,39 @@
-## Hi there 👋
-<!-- Profile Views -->
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=KostasBan&label=Profile%20views&color=0e75b6&style=flat" alt="KostasBan" /> </p>
+# Kostas Banakakis
 
-<!--
-**KostasBan/KostasBan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Unity Technical Lead / Senior Unity Engineer**
 
-Here are some ideas to get you started:
+I build scalable runtime architecture, gameplay systems, and production pipelines for
+real-time interactive applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work focuses on modular, data-driven systems that support high-cadence releases,
+performance-critical environments, and cross-functional teams. I’ve shipped products
+across mobile and WebGL, and I care deeply about reliability, iteration speed, and
+maintainable codebases.
+
+---
+
+## Current Focus
+
+- Runtime & gameplay architecture
+- Data-driven content pipelines (Addressables, configuration-based systems)
+- Performance optimization & profiling
+- CI/CD, build automation, and developer tooling
+- Enabling teams through reusable systems and workflows
+
+---
+
+## Selected Work
+
+- **Unity Bundle Version Labeler (GitHub Action)**  
+  GitHub Action for automatically labeling Unity builds with version and bundle
+  metadata to improve build traceability and release visibility.
+
+- **Nurture** — Interactive learning platform for kids (mobile)
+- **Coco Care (Rokoko)** — Digital rehabilitation platform using real-time motion tracking
+- Serious games & training platforms across enterprise and healthcare
+
+---
+
+## Links
+
+- **LinkedIn:** https://linkedin.com/in/kostas-banakakis
